@@ -1,7 +1,7 @@
 ---
 # The system packages required to build RPMs from the efs-utils
 # source.  See here for more details:
-# https://github.com/aws/efs-utils/blob/v4.0.0/INSTALL.md
+# https://github.com/aws/efs-utils/blob/v4.0.1/INSTALL.md
 package_names:
   - binutils
   - cargo
@@ -16,4 +16,4 @@ package_names:
   - rpm-build
 
 # The version of amazon-efs-utils to install
-version: 4.0.0
+version: 4.0.1
